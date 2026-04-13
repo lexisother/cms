@@ -4690,7 +4690,7 @@ SQL;
             return $fallback;
         }
 
-        if (empty($attribute) || !isset($element->$attribute)) {
+        if (empty($attribute) || !empty($element->$attribute)) {
             // Default to the URL
             return (string)$element->getUrl();
         }
